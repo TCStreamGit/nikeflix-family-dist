@@ -209,7 +209,7 @@ provider-name="jurialmunkey">
   </assets>
 </extension>
 </addon>
-<addon id="plugin.video.umbrella" name="Umbrella" provider-name="Umbrella" version="6.7.92+nikeflix.19">
+<addon id="plugin.video.umbrella" name="Umbrella" provider-name="Umbrella" version="6.7.92+nikeflix.20">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0" />
 		<import addon="script.module.requests" />
@@ -1621,7 +1621,7 @@ provider-name="jurialmunkey">
   </assets>
 </extension>
 </addon>
-<addon id="service.nikeflix" name="NikeFlix Service" version="0.4.0" provider-name="NikeFlix">
+<addon id="service.nikeflix" name="NikeFlix Service" version="0.4.1" provider-name="NikeFlix">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
